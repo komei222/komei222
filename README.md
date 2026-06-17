@@ -8,6 +8,7 @@ Indie developer who ships consumer products end-to-end — idea → design → c
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
+| **BallerShot** | AI basketball shot-tracker — detects makes/misses from video, plus multiplayer VS modes (3-pt contest, HORSE) | Swift/SwiftUI · Gemini Vision · HealthKit · Live Activities | [code](https://github.com/komei222/ballershot) |
 | **NiceRec** | Turns YouTube travel videos into mapped lists of every place mentioned | React Native/Expo · Next.js · Claude · Google Maps · Firebase | [nicerec.app](https://nicerec.app) · [mobile](https://github.com/komei222/nicerec-mobile) · [web](https://github.com/komei222/nicerec-web-app) |
 | **DescribePerfect** | AI YouTube description generator — SEO copy, chapters & tags for creators | Next.js · Gemini · Firebase · Stripe | [describeperfect.com](https://describeperfect.com) · [code](https://github.com/komei222/describeperfect) |
 | **TimeSave** | Chrome extension: instant AI summary + clickable timestamps for any video | MV3 · Vanilla JS · Firebase | [code](https://github.com/komei222/timesave) |
@@ -16,10 +17,10 @@ Indie developer who ships consumer products end-to-end — idea → design → c
 | **NiceRec API** | Serverless transcript + multi-tier OCR service powering NiceRec | Node · Express · Vercel/Fly | [code](https://github.com/komei222/nicerec-api) |
 
 ## 🛠️ Stack
-**Languages:** TypeScript · JavaScript · Swift · Python
-**Frontend:** Next.js · React · React Native/Expo · SwiftUI · Tailwind · WebGL
-**Backend / Data:** Node/Express · Firebase (Auth + Firestore) · Stripe · Vercel · Fly.io
-**AI:** Claude (Anthropic) · Gemini · OpenAI — agents, structured extraction, RAG
+**Languages:** Swift · TypeScript · JavaScript · Python
+**Frontend:** SwiftUI · Next.js · React · React Native/Expo · Tailwind · WebGL
+**Backend / Data:** Node/Express · Firebase (Auth + Firestore) · Stripe · Vercel · Fly.io · Cloudflare Workers
+**AI:** Claude (Anthropic) · Gemini (incl. Vision) · OpenAI — agents, structured extraction, RAG
 
 ## 📫 Reach me
 🌐 [komeiw.com](https://komeiw.com)  ·  ✉️ komeiw222@gmail.com
